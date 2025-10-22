@@ -1,0 +1,6 @@
+.contact-page h1{ color:#3b2f2f; }
+.contact-details p{ color: #4b3a33; }
+.opening-hours{ list-style:none; padding:0; color:#4b3a33; }
+.map-box{ background: linear-gradient(180deg, #efe7df, #f7f3f1); border:1px solid rgba(59,47,47,0.06); padding:1.2rem; text-align:center; color:#3b2f2f; border-radius:8px; }
+.contact-form .form-control{ border-radius:6px; }
+@media (max-width:768px){ .map-box{ margin-top:1rem; } }

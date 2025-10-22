@@ -1,0 +1,126 @@
+.hc-header {
+  background: linear-gradient(90deg, #3b2f2f, #2b1f1f); /* coffee browns */
+  color: #fff8f2; /* cream text */
+  box-shadow: 0 2px 8px rgba(0,0,0,0.18);
+  position: fixed; /* make header fixed to top */
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1000;
+  backdrop-filter: blur(6px);
+}
+
+.hc-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.6rem 1rem;
+  height: 64px; /* fixed header height for layout calculations */
+}
+
+.hc-brand {
+  display: flex;
+  align-items: center;
+}
+
+.hc-logo-link {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  color: inherit;
+}
+
+.hc-logo {
+  width: 48px;
+  height: 48px;
+  margin-right: 0.75rem;
+  flex-shrink: 0;
+}
+
+.hc-title {
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  color: #fff8f2;
+}
+
+.hc-sub {
+  font-size: 0.78rem;
+  color: rgba(255,248,242,0.85);
+  line-height: 1;
+}
+
+.hc-nav {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.hc-link {
+  color: rgba(255,248,242,0.95);
+  text-decoration: none;
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  transition: background 120ms ease, color 120ms ease;
+}
+
+.hc-link.active,
+.hc-link:hover {
+  background: rgba(255,255,255,0.06);
+  color: #fff;
+}
+
+.hc-cta .btn {
+  font-size: 0.85rem;
+}
+
+/* Mobile */
+.hc-toggle {
+  display: none;
+  background: transparent;
+  border: none;
+  width: 42px;
+  height: 36px;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.hc-toggle span {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #fff;
+  margin: 3px 0;
+  transition: transform 200ms ease, opacity 200ms ease;
+}
+.hc-toggle.open span:nth-child(1) { transform: translateY(6px) rotate(45deg); }
+.hc-toggle.open span:nth-child(2) { opacity: 0; }
+.hc-toggle.open span:nth-child(3) { transform: translateY(-6px) rotate(-45deg); }
+
+@media (max-width: 800px) {
+  .hc-toggle { display: flex; }
+  .hc-nav {
+    position: absolute;
+    top: 64px;
+    right: 12px;
+  background: linear-gradient(180deg, rgba(43,31,31,0.98), rgba(31,21,21,0.99));
+    flex-direction: column;
+    gap: 0.5rem;
+    padding: 0.75rem;
+    border-radius: 8px;
+    box-shadow: 0 8px 30px rgba(2,6,23,0.6);
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-8px) scale(0.98);
+    transition: opacity 180ms ease, transform 180ms ease;
+    min-width: 160px;
+  }
+  .hc-nav.open {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+  }
+  .hc-link { padding: 0.6rem 0.8rem; }
+  .hc-cta { display: flex; gap: 0.5rem; margin-top: 0.4rem; }
+}

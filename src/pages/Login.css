@@ -1,0 +1,5 @@
+.login-page{ min-height: calc(100vh - 64px); background: linear-gradient(180deg, rgba(59,47,47,0.03), rgba(43,31,31,0.02)); }
+.login-card{ width:420px; max-width:92vw; background: #fff; border-radius:10px; border:none; box-shadow:0 10px 30px rgba(43,31,31,0.08); }
+.login-card .form-control{ border-radius:6px; }
+.login-card a.small{ color:#6b5a4b; }
+@media (max-width:480px){ .login-card{ padding:1rem; } }

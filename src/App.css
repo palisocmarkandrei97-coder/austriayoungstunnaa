@@ -28,6 +28,28 @@
   color: #61dafb;
 }
 
+/* Simple layout tweaks */
+body {
+  padding-top: 64px; /* space for fixed header (matches .hc-container height) */
+}
+
+/* Layout to keep footer at bottom when content is short */
+.app-root {
+  display: flex;
+  flex-direction: column;
+  min-height: calc(100vh - 64px); /* full viewport minus header height */
+}
+.app-main {
+  flex: 1 0 auto;
+}
+
+/* Ensure footer sits outside main content and at bottom */
+footer.fc-footer { flex-shrink: 0; }
+
+.container h1 {
+  margin-bottom: 1rem;
+}
+
 @keyframes App-logo-spin {
   from {
     transform: rotate(0deg);

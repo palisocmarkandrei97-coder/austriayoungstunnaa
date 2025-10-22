@@ -1,0 +1,11 @@
+.about-hero{ background: linear-gradient(180deg,#3b2f2f,#2b1f1f); color:#fff8f2; padding:3.5rem 0; }
+.about-hero .lead{ color: rgba(255,248,242,0.9); }
+
+.mission .about-card{ background: rgba(255,248,242,0.03); border:1px solid rgba(255,248,242,0.04); }
+.timeline-items{ display:flex; gap:1rem; margin-top:1rem; }
+.timeline-item{ background: rgba(255,255,255,0.03); padding:0.75rem 1rem; border-radius:6px; color: #fff8f2; }
+
+.team-preview .card{ background: #fff; border: none; }
+.about-nested{ background: transparent; }
+
+@media (max-width:768px){ .timeline-items{ flex-direction:column; } }

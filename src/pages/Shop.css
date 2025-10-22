@@ -1,0 +1,6 @@
+.reservation-page h1{ color:#3b2f2f; }
+.reservation-form{ background: linear-gradient(180deg,#fff,#fbf8f6); border-radius:8px; }
+.reservation-form .form-control{ border-radius:6px; }
+.list-group-item{ border-radius:8px; margin-bottom:0.6rem; border:1px solid rgba(59,47,47,0.06); }
+.reservation-page .text-muted{ color:#6b5a4b; }
+@media (max-width:768px){ .reservation-form{ padding:1rem; } }

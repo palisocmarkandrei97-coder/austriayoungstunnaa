@@ -1,0 +1,8 @@
+.menu-page h1{ color:#3b2f2f; }
+.menu-card{ border-radius:10px; overflow:hidden; border:none; box-shadow:0 8px 24px rgba(43,31,31,0.08); }
+.menu-card .card-img-top{ height:200px; object-fit:cover; }
+.menu-card .card-body{ background: #fff; }
+.menu-card .card-footer{ background:#fff; border-top: none; }
+.menu-card .card-title{ color:#3b2f2f; }
+.menu-page .filters .btn{ min-width:80px; }
+@media (max-width:768px){ .menu-card .card-img-top{ height:160px; } }

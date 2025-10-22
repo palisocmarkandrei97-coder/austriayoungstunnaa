@@ -1,0 +1,4 @@
+.notfound-page{ min-height: calc(100vh - 64px); background: linear-gradient(180deg,#f7f3f1,#fff); display:flex; align-items:center; justify-content:center; }
+.nf-emoji{ font-size:3.5rem; margin-bottom:0.6rem; }
+.notfound-page h1{ color:#3b2f2f; }
+.notfound-page .text-muted{ color:#6b5a4b; }
